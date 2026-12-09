@@ -1137,16 +1137,16 @@
 		"key": "ctrl+shift+pagedown",
 		"command": "workbench.action.moveEditorRightInGroup"
 	},
-	{
-		"key": "ctrl+shift+pageup",
-		"command": "workbench.action.terminal.scrollUpPage",
-		"when": "terminalFocusInAny || terminalFindFocused || terminalTabsFocus"
-	},
-	{
-		"key": "ctrl+shift+pagedown",
-		"command": "workbench.action.terminal.scrollDownPage",
-		"when": "terminalFocusInAny || terminalFindFocused || terminalTabsFocus"
-	},
+	//{
+	//	"key": "ctrl+shift+pageup",
+	//	"command": "workbench.action.terminal.scrollUpPage",
+	//	"when": "terminalFocusInAny || terminalFindFocused || terminalTabsFocus"
+	//},
+	//{
+	//	"key": "ctrl+shift+pagedown",
+	//	"command": "workbench.action.terminal.scrollDownPage",
+	//	"when": "terminalFocusInAny || terminalFindFocused || terminalTabsFocus"
+	//},
 
 	/* Split Editor */
 	{
@@ -1510,6 +1510,11 @@
 	{
 		"key": "alt+k /",
 		"command": "editor.emmet.action.removeTag",
+		"when": "editorTextFocus"
+	},
+	{
+		"key": "alt+k m",
+		"command": "editor.emmet.action.matchTag",
 		"when": "editorTextFocus"
 	},
 

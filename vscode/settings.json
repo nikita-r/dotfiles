@@ -373,6 +373,7 @@
 
 	/* Multi Diff */
 	"multiDiffEditor.syncSplitView": false,
+	"multiDiffEditor.experimental.variant": "noCards",
 
 	/* GitHub */
 	"github.showAvatar": false,
@@ -446,6 +447,7 @@
 	"terraform.codelens.referenceCount": true, /* HashiCorp.terraform */
 	"hexeditor.inspectorType": "sidebar", /* ms-vscode.hexeditor */
 	"hexeditor.maxFileSize": 99,
+	"hexeditor.defaultEditMode": "replace",
 	"mssql.copyRemoveNewLine": false, /* ms-mssql.mssql */
 	"mssql.query.displayBitAsNumber": false,
 	"mssql.resultsGrid.autoSizeColumnsMode": "headerOnly",
@@ -562,6 +564,7 @@
 
 	/* dotnet */
 	"dotnet.projects.enableAutomaticRestore": false,
+	"dotnet.copilotDotnetPlugin.enableAutoInstall": false,
 	"dotnet.formatting.organizeImportsOnFormat": true,
 	"dotnet.backgroundAnalysis.analyzerDiagnosticsScope": "fullSolution",
 	"dotnet.inlayHints.enableInlayHintsForParameters": true,
@@ -596,6 +599,7 @@
 	"python.analysis.inlayHints.functionReturnTypes": true,
 
 	/* ES */
+	"jsts-chat-features.skills.enabled": false,
 	"js/ts.suggestionActions.enabled": false,
 	"js/ts.implicitProjectConfig.experimentalDecorators": true,
 	"js/ts.inlayHints.enumMemberValues.enabled": true,
@@ -1323,6 +1327,7 @@
 			"window.inactiveBorder": "#402040",
 
 			/* Selective Hue: 210/360 */
+			"selection.background": "#135",
 			"editor.selectionBackground": "#135",
 			"editor.inactiveSelectionBackground": "#135",
 			"editor.hoverHighlightBackground": "#147",
@@ -1529,8 +1534,8 @@
 	},
 	"dotnet.preferVisualStudioCodeFileSystemWatcher": true,
 
-	"explorer.fileNesting.enabled": true,
-	"explorer.fileNesting.expand": false,
+	"explorer.fileNesting.enabled": true, // default from v1.150
+	"explorer.fileNesting.expand": false, // default from v1.150
 	"explorer.fileNesting.patterns": {
 		//"*": "${capture}.map",
 		"*proj": "${capture}proj.*",

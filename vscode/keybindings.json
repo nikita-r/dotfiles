@@ -901,24 +901,29 @@
 		"command": "-editor.action.marker.prevInFiles"
 	},
 	{
+		"key": "ctrl+f8",
+		"command": "workbench.action.terminal.sendSequence",
+		"args": { "text": "${relativeFile}" }
+	},
+	{
+		"key": "ctrl+shift+f8",
+		"command": "workbench.action.terminal.sendSequence",
+		"args": { "text": "${file}" }
+	},
+	{
+		"key": "shift+f8",
+		"command": "workbench.action.terminal.sendSequence",
+		"args": { "text": "${selectedText}" }
+	},
+	{
+		"key": "shift+f8",
+		"command": "Command requires the Selection to be Single",
+		"when": "editorHasMultipleSelections"
+	},
+	{
 		"key": "f8",
 		"command": "workbench.action.terminal.runSelectedText",
 		"when": "editorTextFocus"
-	},
-	{
-		"key": "shift+f8",
-		"command": "PowerShell.RunSelection",
-		"when": "editorTextFocus && editorLangId == 'powershell'"
-	},
-	{
-		"key": "shift+f8",
-		"command": "python.execSelectionInTerminal",
-		"when": "editorTextFocus && editorLangId == 'python'"
-	},
-	{
-		"key": "shift+f8",
-		"command": "jupyter.execSelectionInteractive",
-		"when": "editorTextFocus && jupyter.ownsSelection"
 	},
 	{ "command": "noop", "when": "editorTextFocus", "key": "shift+enter" },
 	{
@@ -927,27 +932,12 @@
 		"when": "editorHasMultipleSelections"
 	},
 	{
-		"key": "shift+f8",
-		"command": "Command requires the Selection to be Single",
-		"when": "editorHasMultipleSelections"
-	},
-	{
 		"key": "f8",
 		"command": "Command requires codes to be selected and in-focus in Editor",
 		"when": "!editorTextFocus || !editorHasSelection"
 	},
 	{
-		"key": "shift+f8",
-		"command": "Command requires codes to be selected and in-focus in Editor",
-		"when": "!editorTextFocus || !editorHasSelection"
-	},
-	{
 		"key": "f8",
-		"command": "",
-		"when": "terminalFocus"
-	},
-	{
-		"key": "shift+f8",
 		"command": "",
 		"when": "terminalFocus"
 	},
@@ -1137,16 +1127,6 @@
 		"key": "ctrl+shift+pagedown",
 		"command": "workbench.action.moveEditorRightInGroup"
 	},
-	//{
-	//	"key": "ctrl+shift+pageup",
-	//	"command": "workbench.action.terminal.scrollUpPage",
-	//	"when": "terminalFocusInAny || terminalFindFocused || terminalTabsFocus"
-	//},
-	//{
-	//	"key": "ctrl+shift+pagedown",
-	//	"command": "workbench.action.terminal.scrollDownPage",
-	//	"when": "terminalFocusInAny || terminalFindFocused || terminalTabsFocus"
-	//},
 
 	/* Split Editor */
 	{

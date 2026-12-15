@@ -528,7 +528,6 @@
 	"[lean4]": {
 		"editor.bracketPairColorization.independentColorPoolPerBracketType": false,
 	},
-	"lean4.alwaysAskBeforeInstallingLeanVersions": true,
 
 	"[c][cpp][cuda-cpp][r][perl]": {
 		"editor.language.colorizedBracketPairs": [["(",")"],["{","}"]],
@@ -566,6 +565,10 @@
 	"java.project.importHint": false,
 	"java.import.generatesMetadataFilesAtProjectRoot": false,
 	"java.autobuild.enabled": false,
+
+	/* Lean 4 */
+	"lean4.alwaysShowTitleBarMenu": false,
+	"lean4.alwaysAskBeforeInstallingLeanVersions": true,
 
 	/* dotnet */
 	"dotnet.projects.enableAutomaticRestore": false,
@@ -811,7 +814,7 @@
 			{ "scope": [ "punctuation.definition.variable variable", "punctuation.definition.variable.shell", "punctuation.definition.variable.ruby", "punctuation.definition.variable.php" ], "settings": { "foreground": "#69c" } },
 			{ "scope": [ "punctuation.definition.variable variable.parameter.positional", "punctuation.definition.option", "punctuation.definition.variable.percent", "variable.parameter.batchfile" ], "settings": { "foreground": "#f9c" } },
 			{ "scope": [ "variable.language", "variable.parameter.function.language.special", "keyword.other.Slot", "keyword.operator.Function" ], "settings": { "foreground": "#f9c" } },
-			{ "scope": [ "constant.language", "keyword.keys", "entity.name.type.option.rust", "keyword.operator.expression.void", "constant.other.general.math.tex" ], "settings": { "foreground": "#0af" } },
+			{ "scope": [ "constant.language", "keyword.keys", "entity.name.type.option.rust", "keyword.type.void", "keyword.operator.expression.void", "constant.other.general.math.tex" ], "settings": { "foreground": "#0af" } },
 			{ "scope": [ "keyword.operator.unary", "keyword.operator.other.ruby", "keyword.operator.custom.prefix", "keyword.operator.filetest", "keyword.operator.arithmetic.shell", "punctuation.section.arithmetic" ], "settings": { "foreground": "#0af" } },
 			{ "scope": [ "keyword.operator.logical", "keyword.operator.boolean", "keyword.operator.logical.python", "keyword.operator.word.logical", "keyword.operator.wordlike" ], "settings": { "foreground": "#0af" } },
 			{ "scope": [ "punctuation.separator.question-mark", "keyword.operator.null-coalescing", "keyword.other.DDL.create.II.sql", "keyword.on", "keyword.operator.Bang", "keyword.operator.PatternTest" ], "settings": { "foreground": "#0af" } },
@@ -860,7 +863,7 @@
 			{ "scope": "invalid, invalid.illegal", "settings": { "foreground": "#f05" } },
 			{ "scope": [ "invalid.deprecated", "variable.legacy.builtin.python", "string.unquoted.attribute-value" ], "settings": { "foreground": "#fc9" } },
 			{ "scope": [ "keyword.other.unit.user-defined", "comment.documentation.processingInstruction", "invalid.illegal.lean4" ], "settings": { "foreground": "#fc9" } },
-			{ "scope": [ "keyword.other.powerquery", "meta.accessor.setter.cs variable.other.value.cs", "storage.type.modifier.calling-convention", "punctuation.separator.continuation", "keyword.control.newline.tex", "punctuation.line.separator.math", "punctuation.definition.math.end.markdown" ], "settings": { "foreground": "#3df" } },
+			{ "scope": [ "keyword.other.powerquery", "storage.type.modifier.calling-convention", "punctuation.separator.continuation", "keyword.control.newline.tex", "punctuation.line.separator.math", "punctuation.definition.math.end.markdown" ], "settings": { "foreground": "#3df" } },
 			{ "scope": [ "string.quoted.double.sql punctuation.definition.string", "punctuation.definition.string entity.name.command.shell", "punctuation.separator.dictionary.inline-struct", "punctuation.definition.array.shell" ], "settings": { "foreground": "#c6c" } },
 			{ "scope": "punctuation.parenthesis.begin.python, punctuation.parenthesis.end.python, punctuation.definition.arguments.shell", "settings": { "foreground": "#c6c" } },
 			{ "scope": "constant.other.ellipsis, keyword.operator.variadic", "settings": { "foreground": "#c6c" } },
@@ -903,7 +906,7 @@
 			{ "scope": [ "entity.namespace", "entity.other.inherited-class", "constant.language.capital-identifier.ocaml", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.alias" ], "settings": { "foreground": "#dcf" } },
 			{ "scope": [ "storage.type.generic.java", "storage.type.template.argument", "keyword.other.type.metatype", "keyword.other.type.swift", "keyword.type.scala", "support.type.builtin.js", "support.type.builtin.ts", "support.type.builtin.tsx", "support.other.namespace", "punctuation.separator.namespace.ruby" ], "settings": { "foreground": "#b9f" } },
 			{ "scope": [ "keyword.operator.noexcept", "keyword.operator.sizeof", "keyword.operator.alignof", "keyword.operator.typeid", "keyword.operator.alignas" ], "settings": { "foreground": "#b9f" } },
-			{ "scope": [ "source.css variable", "variable.css", "variable.argument.css", "support.type.custom-property.name", "variable.scss", "constant.character.math" ], "settings": { "foreground": "#9dd" } },
+			{ "scope": [ "source.css variable", "variable.css", "variable.argument.css", "support.type.custom-property.name", "variable.scss", "meta.accessor.setter.cs variable.other.value.cs", "constant.character.math" ], "settings": { "foreground": "#9dd" } },
 			{ "scope": [ "string.unquoted.alias.graphql", "support.other.variable.less", "support.type.custom-property" ], "settings": { "foreground": "#b9f" } },
 			{ "scope": [ "keyword.other.special-method", "support.function.kernel.ruby", "storage.type.ocaml", "support.variable.swift", "keyword.statement.zig" ], "settings": { "foreground": "#b9f" } },
 			{ "scope": [ "constant.other.time", "meta.type.cast.expr", "meta.type.new.expr", "support.constant.dom", "support.constant.json", "support.constant.math", "punctuation.definition.string.end.tex", "punctuation.definition.string.end.latex" ], "settings": { "foreground": "#b9f" } },
@@ -1623,6 +1626,7 @@
 	"chat.persistentProgressVerbosity": "conversation",
 	"chat.agent.thinking.generateTitles": false,
 	"chat.tools.compressOutput.enabled": true,
+	"chat.copilot.programmaticToolCalling.enabled": true,
 	"chat.hooks.showWarnings": true,
 	"github.copilot.chat.agent.autoFix": false,
 	"chat.notifyWindowOnConfirmation": "always",
@@ -1663,4 +1667,5 @@
 
 	/*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*/
 	"application.shellEnvironmentResolutionTimeout": 33,
+	"markdown-mermaid.interactiveEditing.enabled": true,
 }

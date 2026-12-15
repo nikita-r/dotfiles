@@ -240,6 +240,9 @@
 		"when": "editorFocus"
 	},
 
+	/* Ctrl+L */
+	{ "command": "", "key": "ctrl+l" },
+
 	/* Q */
 	{
 		"key": "ctrl+q",
@@ -891,15 +894,7 @@
 		"when": "codeActionMenuVisible"
 	},
 
-	/* Retain F8 to Send Selected Text to Active Terminal */
-	{
-		"key": "f8",
-		"command": "-editor.action.marker.nextInFiles"
-	},
-	{
-		"key": "shift+f8",
-		"command": "-editor.action.marker.prevInFiles"
-	},
+	/* [Shift] [Cmd] F8 to "workbench.action.terminal.*" */
 	{
 		"key": "ctrl+f8",
 		"command": "workbench.action.terminal.sendSequence",
@@ -917,9 +912,10 @@
 	},
 	{
 		"key": "shift+f8",
-		"command": "Command requires the Selection to be Single",
-		"when": "editorHasMultipleSelections"
+		"command": "",
+		"when": "terminalFocus"
 	},
+	/* F8 to Run Selected Text in Active Terminal */
 	{
 		"key": "f8",
 		"command": "workbench.action.terminal.runSelectedText",
@@ -942,7 +938,6 @@
 		"when": "terminalFocus"
 	},
 	{ "command": "noop", "when": "terminalFocus && terminalTextSelectedInFocused", "key": "f8" },
-	{ "command": "noop", "when": "terminalFocus && terminalTextSelectedInFocused", "key": "shift+f8" },
 
 	/* Accept Next of Inline Suggestion */
 	{

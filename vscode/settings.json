@@ -680,10 +680,16 @@
 
 	"terminal.integrated.commandsToSkipShell": [
 		"noop",
-		"terminal.focus",
+
+		"terminal.focus", "breadcrumbs.focus",
 		"scrollPageUp", "scrollPageDown", "editorScroll",
 		"workbench.action.focusQuickOpen",
 		"workbench.files.action.focusFilesExplorer",
+		"workbench.action.terminal.showQuickFixes",
+
+		"workbench.action.toggleSidebarVisibility",
+		"workbench.action.toggleAuxiliaryBar",
+		"workbench.action.output.toggleOutput",
 	],
 	"terminal.integrated.allowMnemonics": true,
 
@@ -956,7 +962,7 @@
 
 	"workbench.colorCustomizations": {
 		"modernSash.gripForeground": "#abc0",
-		"search.resultsInfoForeground": "#abc0",
+		//"search.resultsInfoForeground": "#abc0",
 		"tab.divider": "#abc0",
 
 		/* differential */
@@ -1607,9 +1613,8 @@
 	"inlineChat.askInChat": false,
 	"inlineChat.defaultModel": "Claude Haiku 5.5 (copilot)",
 	"chat.implicitContext.enabled": { "panel": "first" }, // for the Ask mode
-	"claudeCode.preferredLocation": "panel",
-	"claudeCode.hideOnboarding": true,
 	"chat.btwTip.enabled": false,
+	"chat.responseStatsTokens": "count",
 	"chat.requestQueuing.defaultAction": "queue",
 	"chat.useCustomizationsInParentRepositories": true,
 

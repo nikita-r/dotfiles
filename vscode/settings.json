@@ -986,7 +986,6 @@
 			"merge.incomingHeaderBackground": "#37f7",
 
 			/* miscellaneous */
-			"widget.border": "#000",
 			"widget.shadow": "#000",
 			"scrollbar.shadow": "#1230",
 			"editorLink.activeForeground": "#fff",
@@ -1077,16 +1076,18 @@
 			"agentsNewSessionButton.border": "#4C6680",
 			"tree.inactiveIndentGuidesStroke": "#345",
 			"tree.indentGuidesStroke": "#468",
-			"pickerGroup.border": "#666",
 			"textBlockQuote.background": "#202428",
 			"sideBar.background": "#202428",
 			"sideBar.border": "#666",
 			"sideBarSectionHeader.border": "#4C6680",
+			"editorGroupHeader.tabsBorder": "#999",
 			"tab.border": "#666",
+			"editorGroupHeader.border": "#718293",
+			"widget.border": "#718293",
+			"pickerGroup.border": "#666",
 			"sideBarStickyScroll.border": "#666",
 			"modernEditorTab.inactiveBackground": "#202428",
 			"editorGroup.border": "#4C6680",
-			"editorGroupHeader.border": "#4C6680",
 			"editorRuler.foreground": "#3c96", // 160°
 			"editorStickyScroll.background": "#203038",
 			"editorStickyScrollHover.background": "#304854",
@@ -1175,8 +1176,6 @@
 			"statusBar.border": "#6669",
 			"titleBar.border": "#6669",
 			"sideBarSectionHeader.border": "#666",
-			"editorGroupHeader.tabsBorder": "#666",
-			"editorGroupHeader.border": "#666",
 		},
 
 		"[*Dark+]": {
@@ -1265,6 +1264,8 @@
 			"tab.activeModifiedBorder": "#48F080",
 			"tab.unfocusedActiveModifiedBorder": "#48F080",
 			"tab.border": "#208040",
+			"editorGroupHeader.border": "#708878",
+			"widget.border": "#708878",
 			"sideBarStickyScroll.border": "#208040",
 			"tab.inactiveBackground": "#303632",
 			"tab.inactiveModifiedBorder": "#3c6",
@@ -1287,7 +1288,6 @@
 			"statusBarItem.hoverForeground": "#fff",
 
 			/* Hue: 160/360 */
-			"editorGroupHeader.border": "#365",
 			"breadcrumb.focusForeground": "#9cb",
 			"statusBarItem.remoteBackground": "#208060",
 			"statusBarItem.offlineBackground": "#800000", // Maroon
@@ -1655,7 +1655,7 @@
 	"chat.agent.networkFilter": true,
 	"chat.agent.sandbox.network.allowedDomains": [],
 	"chat.agent.sandbox.network.deniedDomains": [],
-	"chat.agent.sandbox.network.allowLocalNetwork": false,
+	//"chat.agent.sandbox.network.allowLocalNetwork": false,
 	"chat.agent.sandbox.enabled": "on",
 	"chat.agent.sandbox.fileSystem.userConfiguredPaths": {},
 

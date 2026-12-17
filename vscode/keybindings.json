@@ -242,6 +242,11 @@
 
 	/* Ctrl+L */
 	{ "command": "", "key": "ctrl+l" },
+	{
+		"key": "ctrl+l",
+		"command": "workbench.action.browser.focusUrlInput",
+		"when": "activeEditor == 'workbench.editor.browser'"
+	},
 
 	/* Q */
 	{
@@ -894,7 +899,7 @@
 		"when": "codeActionMenuVisible"
 	},
 
-	/* [Shift] [Cmd] F8 to "workbench.action.terminal.*" */
+	/* [Shift] [Cmd] F8 to send to Terminal */
 	{
 		"key": "ctrl+f8",
 		"command": "workbench.action.terminal.sendSequence",
@@ -1488,7 +1493,7 @@
 		"when": "editorTextFocus"
 	},
 	{
-		"key": "alt+k m",
+		"key": "alt+k alt+m",
 		"command": "editor.emmet.action.matchTag",
 		"when": "editorTextFocus"
 	},
@@ -1535,18 +1540,8 @@
 	/* [+]^Enter */
 	{
 		"key": "ctrl+enter",
-		"command": "notebook.cell.insertCodeCellBelow",
-		"when": "notebookCellFocused && !notebookCellEditorFocused"
-	},
-	{
-		"key": "ctrl+enter",
 		"command": "previewSelectedCodeAction",
 		"when": "codeActionMenuVisible"
-	},
-	{
-		"key": "ctrl+shift+enter",
-		"command": "notebook.cell.insertCodeCellAbove",
-		"when": "notebookCellFocused && !notebookCellEditorFocused"
 	},
 
 	/* Ctrl+Shift+f: Focus the Search Viewlet */
@@ -2022,6 +2017,11 @@
 
 	/* alefragnani.Bookmarks is dysfunctional when "activeEditor =~ /^workbench\\.editor\\.(notebook|interactive)$/" */
 	/* Notebook Cell commands */
+	{
+		"key": "ctrl+alt+l", // instead of ^L
+		"command": "notebook.centerActiveCell",
+		"when": "notebookEditorFocused"
+	},
 	{
 		"key": "shift+alt+j",
 		"command": "notebook.cell.execute",

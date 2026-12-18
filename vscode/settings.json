@@ -1,6 +1,6 @@
 {
 	"window.titleSeparator": " · ",
-	"window.title": "Code${separator}${profileName}${separator}${rootName}${separator}${dirty}${activeEditorShort}|${activeEditorState}", // ┇
+	"window.title": "${remoteName}${separator}Code${separator}${profileName}${separator}${rootNameShort}${separator}${dirty}${activeEditorShort}|${activeEditorState}", // ┇
 
 	"update.mode": "none", // or "manual"
 	"update.showReleaseNotes": false,
@@ -801,7 +801,8 @@
 			{ "scope": "log.date", "settings": { "foreground": "#0cc" } },
 			{ "scope": [ "log.exception", "meta.path.search", "markup.inline.raw" ], "settings": { "foreground": "#dcf" } },
 			{ "scope": [ "meta.diff.header", "string.unquoted.batchfile", "variable.parameter.definition.label.latex", "constant.other.reference.label.latex" ], "settings": { "foreground": "#69c" } },
-			{ "scope": [ "meta.diff.range", "markup.heading", "meta.separator.diff", "variable.language.omitted", "comment.wildcard.elixir", "support.other.match.any.regexp", "meta.accessor.setter.cs variable.other.value.cs", "keyword.operator.address.go", "punctuation.definition.function.pointer", "punctuation.definition.list.begin.markdown" ], "settings": { "foreground": "#69c", "fontStyle": "bold" } },
+			{ "scope": [ "meta.diff.range", "markup.heading", "meta.separator.diff", "variable.language.omitted", "comment.wildcard.elixir", "support.other.match.any.regexp" ], "settings": { "foreground": "#69c", "fontStyle": "bold" } },
+			{ "scope": [ "meta.accessor.setter.cs variable.other.value.cs", "keyword.operator.address.go", "punctuation.definition.function.pointer", "punctuation.definition.list.begin.markdown" ], "settings": { "foreground": "#69c", "fontStyle": "bold" } },
 			{ "scope": [ "meta.diff.index", "support.function.git-rebase", "punctuation.definition.from-file.diff", "punctuation.definition.to-file.diff" ], "settings": { "foreground": "#f9c" } },
 			{ "scope": [ "punctuation.definition.string.begin.tex", "punctuation.definition.string.begin.latex", "meta.generator-expression.cmake", "punctuation.definition.string.begin.cmake", "punctuation.definition.string.end.cmake" ], "settings": { "foreground": "#f9c" } },
 			{ "scope": [ "punctuation.section.embedded", "punctuation.section.embedded source", "keyword.other.interpolation", "punctuation.definition.interpolation", "punctuation.definition.template-expression.begin", "punctuation.definition.template-expression.end", "punctuation.section.embedded.begin.php", "punctuation.section.embedded.end.php" ], "settings": { "foreground": "#69c" } },
@@ -1293,6 +1294,9 @@
 			"editorGroupHeader.border": "#708880",
 			"widget.border": "#708880",
 			"sideBarStickyScroll.border": "#208060",
+			"quickInputTitle.background": "#18362C",
+			"multiDiffEditor.headerBackground": "#18362C",
+			"editorHoverWidget.statusBarBackground": "#18362C",
 			"tab.inactiveBackground": "#303634",
 			"breadcrumb.focusForeground": "#9cb",
 			"statusBarItem.remoteBackground": "#208060",
@@ -1493,6 +1497,7 @@
 	"workbench.editorAssociations": {
 		//"file:/**/*.md": "vscode.markdown.preview.editor",
 		"{git,git-graph,gitlens}:/**/*.{md,svg}": "default",
+		"*.pdf": "default",
 		//"*.{html,htm}": "workbench.editor.browser",
 	},
 
